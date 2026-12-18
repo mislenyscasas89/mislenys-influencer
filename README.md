@@ -55,6 +55,23 @@ Escribe `/agents` → **Create new agent** → descríbele en español qué quie
 
 O copia cualquier archivo de `.claude/agents/`, cámbiale el nombre y las instrucciones.
 
+## Bonus: tu profe de Claude (ai-mentor) 🎓
+**ai-mentor** es un "profe" que mira cómo usas Claude Code y te enseña
+**un truco nuevo cada vez** (sin repetirse). Lo instalas tú, una sola vez,
+escribiendo estas 3 líneas en Claude Code:
+```
+/plugin marketplace add gwenneg/claude-ichiba
+/plugin install ai-mentor@claude-ichiba
+/reload-plugins
+```
+Luego, cuando quieras aprender algo, escribe:
+```
+/ai-mentor:mentor
+```
+Ojo: está pensado sobre todo para programadores, así que algunos consejos serán
+técnicos. No escribe contenido ni es parte del equipo: es para que tú aprendas.
+Si algún día no lo quieres: `/plugin` → desactiva **ai-mentor**.
+
 ## ¿Cómo está hecho? (por si tienes curiosidad)
 - `CLAUDE.md` = las instrucciones de la **Directora** (la jefa del equipo).
 - `.claude/agents/*.md` = una hoja por cada agente: arriba su nombre y cuándo
